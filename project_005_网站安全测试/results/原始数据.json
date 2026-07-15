@@ -1,0 +1,522 @@
+[
+  {
+    "host": "https://senngu.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Xã Sen Ngư - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://senngu.quangtri.gov.vn"
+  },
+  {
+    "host": "quanlynguoicocong.quangtri.gov.vn",
+    "ip": "14.225.11.147",
+    "port": 80,
+    "protocol": "http",
+    "title": "Login | QLNCC",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://quanlynguoicocong.quangtri.gov.vn"
+  },
+  {
+    "host": "dongson.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Phường Đồng Sơn - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://dongson.quangtri.gov.vn"
+  },
+  {
+    "host": "https://congan.quangtri.gov.vn",
+    "ip": "157.15.14.42",
+    "port": 443,
+    "protocol": "https",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://congan.quangtri.gov.vn"
+  },
+  {
+    "host": "https://quanlyduan.quangtri.gov.vn",
+    "ip": "103.226.248.210",
+    "port": 443,
+    "protocol": "https",
+    "title": "H&#x1EC6; TH&#x1ED0;NG C&#x1A0; S&#x1EDE; D&#x1EEE; LI&#x1EC6;U V&#x1EC0; QU&#x1EA2;N L&#xDD; C&#x1EA4;P PH&#xC9;P &#x110;&#x1EA6;U T&#x1AF; TR&#xCA;N &#x110;&#x1ECA;A B&#xC0;N T&#x1EC8;NH QU&#x1EA2;NG TR&#x1ECA;",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://quanlyduan.quangtri.gov.vn"
+  },
+  {
+    "host": "danhoa.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Dân Hóa - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://danhoa.quangtri.gov.vn"
+  },
+  {
+    "host": "https://kimdien.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://kimdien.quangtri.gov.vn"
+  },
+  {
+    "host": "https://tanmy.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Xã Tân Mỹ - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://tanmy.quangtri.gov.vn"
+  },
+  {
+    "host": "senngu.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Sen Ngư - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://senngu.quangtri.gov.vn"
+  },
+  {
+    "host": "https://namtrach.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Xã Nam Trạch - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://namtrach.quangtri.gov.vn"
+  },
+  {
+    "host": "https://namdongha.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://namdongha.quangtri.gov.vn"
+  },
+  {
+    "host": "https://bieumaudvc.quangtri.gov.vn",
+    "ip": "14.225.56.175",
+    "port": 443,
+    "protocol": "https",
+    "title": "Biểu mẫu động",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://bieumaudvc.quangtri.gov.vn"
+  },
+  {
+    "host": "tanmy.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Tân Mỹ - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://tanmy.quangtri.gov.vn"
+  },
+  {
+    "host": "bactrach.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Bắc Trạch - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://bactrach.quangtri.gov.vn"
+  },
+  {
+    "host": "vpub.quangbinh.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 80,
+    "protocol": "http",
+    "title": "301 Moved Permanently",
+    "domain": "quangbinh.gov.vn",
+    "country": "VN",
+    "link": "http://vpub.quangbinh.gov.vn"
+  },
+  {
+    "host": "https://stp.quangtri.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - Sở Tư pháp - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://stp.quangtri.gov.vn"
+  },
+  {
+    "host": "tanthanh.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Tân Thành - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://tanthanh.quangtri.gov.vn"
+  },
+  {
+    "host": "https://bacgianh.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Phường Bắc Gianh - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://bacgianh.quangtri.gov.vn"
+  },
+  {
+    "host": "https://qlvb-botrach.quangbinh.gov.vn",
+    "ip": "157.15.14.35",
+    "port": 443,
+    "protocol": "https",
+    "title": "Đăng nhập TDOffice",
+    "domain": "quangbinh.gov.vn",
+    "country": "VN",
+    "link": "https://qlvb-botrach.quangbinh.gov.vn"
+  },
+  {
+    "host": "lalay.quangtri.gov.vn",
+    "ip": "222.253.23.22",
+    "port": 80,
+    "protocol": "http",
+    "title": "Cổng thông tin điện tử UBND xã La Lay - Xã La Lay - Cổng thông tin",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://lalay.quangtri.gov.vn"
+  },
+  {
+    "host": "tuyenphu.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Tuyên Phú - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://tuyenphu.quangtri.gov.vn"
+  },
+  {
+    "host": "https://botrach.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Xã Bố Trạch - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://botrach.quangtri.gov.vn"
+  },
+  {
+    "host": "dbnd.quangtri.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 80,
+    "protocol": "http",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://dbnd.quangtri.gov.vn"
+  },
+  {
+    "host": "https://quangninh.quangtri.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Xã Quảng Ninh - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://quangninh.quangtri.gov.vn"
+  },
+  {
+    "host": "https://taikhoandvc.quangtri.gov.vn",
+    "ip": "14.225.56.175",
+    "port": 443,
+    "protocol": "https",
+    "title": "Web Tài Khoản Của Tôi",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://taikhoandvc.quangtri.gov.vn"
+  },
+  {
+    "host": "kimphu.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Kim Phú - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://kimphu.quangtri.gov.vn"
+  },
+  {
+    "host": "daugia.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://daugia.quangtri.gov.vn"
+  },
+  {
+    "host": "csdl-trongtrot.quangtri.gov.vn",
+    "ip": "103.56.163.237",
+    "port": 80,
+    "protocol": "http",
+    "title": "Sở Nông nghiệp và Môi trường Tỉnh Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://csdl-trongtrot.quangtri.gov.vn"
+  },
+  {
+    "host": "https://laobao.quangtri.gov.vn",
+    "ip": "222.253.23.22",
+    "port": 443,
+    "protocol": "https",
+    "title": "Cổng thông tin điện tử UBND xã Lao Bảo - Xã Lao Bảo - Quảng Trị - Cổng thông tin",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://laobao.quangtri.gov.vn"
+  },
+  {
+    "host": "https://ninhchau.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND xã Ninh Châu - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://ninhchau.quangtri.gov.vn"
+  },
+  {
+    "host": "sldtbxh.quangbinh.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 80,
+    "protocol": "http",
+    "domain": "quangbinh.gov.vn",
+    "country": "VN",
+    "link": "http://sldtbxh.quangbinh.gov.vn"
+  },
+  {
+    "host": "https://donghoi.quangtri.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Phường Đồng Hới - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://donghoi.quangtri.gov.vn"
+  },
+  {
+    "host": "https://adoi.quangtri.gov.vn",
+    "ip": "222.253.23.22",
+    "port": 443,
+    "protocol": "https",
+    "title": "Home - Xã A Dơi - Hướng Hóa - Cổng thông tin",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://adoi.quangtri.gov.vn"
+  },
+  {
+    "host": "https://trienlamtailieuluutru.quangtri.gov.vn",
+    "ip": "157.15.14.9",
+    "port": 443,
+    "protocol": "https",
+    "title": ".:: Triển lãm số 3D TLLT - Index ::.",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://trienlamtailieuluutru.quangtri.gov.vn"
+  },
+  {
+    "host": "https://truongninh.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND xã Trường Ninh - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://truongninh.quangtri.gov.vn"
+  },
+  {
+    "host": "https://lia.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://lia.quangtri.gov.vn"
+  },
+  {
+    "host": "qptd.quangtri.gov.vn",
+    "ip": "222.253.23.22",
+    "port": 80,
+    "protocol": "http",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://qptd.quangtri.gov.vn"
+  },
+  {
+    "host": "stc.quangtri.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 80,
+    "protocol": "http",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://stc.quangtri.gov.vn"
+  },
+  {
+    "host": "camhong.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Cam Hồng - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://camhong.quangtri.gov.vn"
+  },
+  {
+    "host": "https://ipa.quangtri.gov.vn",
+    "ip": "222.253.23.19",
+    "port": 443,
+    "protocol": "https",
+    "title": "Cổng thông tin Xúc tiến Đầu tư, Thương mại và Du lịch tỉnh Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://ipa.quangtri.gov.vn"
+  },
+  {
+    "host": "https://lalay.quangtri.gov.vn",
+    "ip": "222.253.23.22",
+    "port": 443,
+    "protocol": "https",
+    "title": "Cổng thông tin điện tử UBND xã La Lay - Xã La Lay - Cổng thông tin",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://lalay.quangtri.gov.vn"
+  },
+  {
+    "host": "https://csdlnn.quangtri.gov.vn",
+    "ip": "14.241.120.22",
+    "port": 443,
+    "protocol": "https",
+    "title": "Cơ sở dữ liệu Nông nghiệp tỉnh Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://csdlnn.quangtri.gov.vn"
+  },
+  {
+    "host": "https://camhong.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Xã Cam Hồng - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://camhong.quangtri.gov.vn"
+  },
+  {
+    "host": "trieuco.quangtri.gov.vn",
+    "ip": "222.253.23.22",
+    "port": 80,
+    "protocol": "http",
+    "title": "Cổng thông tin điện tử UBND xã Triệu Cơ - Xã Triệu Cơ - Cổng thông tin",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://trieuco.quangtri.gov.vn"
+  },
+  {
+    "host": "taikhoandvc.quangtri.gov.vn",
+    "ip": "14.225.56.175",
+    "port": 80,
+    "protocol": "http",
+    "title": "Web Tài Khoản Của Tôi",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://taikhoandvc.quangtri.gov.vn"
+  },
+  {
+    "host": "https://tanthanh.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - UBND Xã Tân Thành - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://tanthanh.quangtri.gov.vn"
+  },
+  {
+    "host": "https://kntc.quangbinh.gov.vn",
+    "ip": "222.253.23.22",
+    "port": 443,
+    "protocol": "https",
+    "title": "502 Bad Gateway",
+    "domain": "quangbinh.gov.vn",
+    "country": "VN",
+    "link": "https://kntc.quangbinh.gov.vn"
+  },
+  {
+    "host": "https://csdl-qlclnlts.quangtri.gov.vn",
+    "ip": "103.56.163.237",
+    "port": 443,
+    "protocol": "https",
+    "title": "Sở Nông nghiệp và Môi trường Tỉnh Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://csdl-qlclnlts.quangtri.gov.vn"
+  },
+  {
+    "host": "botrach.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://botrach.quangtri.gov.vn"
+  },
+  {
+    "host": "sngv.quangtri.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - Sở Ngoại vụ - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://sngv.quangtri.gov.vn"
+  },
+  {
+    "host": "contien.quangtri.gov.vn",
+    "ip": "222.253.23.22",
+    "port": 80,
+    "protocol": "http",
+    "title": "Home - Xã Cồn Tiên, tỉnh Quảng Trị - Cổng thông tin",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://contien.quangtri.gov.vn"
+  },
+  {
+    "host": "tuyenlam.quangtri.gov.vn",
+    "ip": "157.15.14.21",
+    "port": 80,
+    "protocol": "http",
+    "title": "Trang chủ - UBND Xã Tuyên Lâm - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "http://tuyenlam.quangtri.gov.vn"
+  },
+  {
+    "host": "https://sngv.quangtri.gov.vn",
+    "ip": "157.15.14.30",
+    "port": 443,
+    "protocol": "https",
+    "title": "Trang chủ - Sở Ngoại vụ - Quảng Trị",
+    "domain": "quangtri.gov.vn",
+    "country": "VN",
+    "link": "https://sngv.quangtri.gov.vn"
+  }
+]

@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>便签</title>
+<HTA:APPLICATION ID="oApp" APPLICATIONNAME="便签" BORDER="none" CAPTION="no" CONTEXTMENU="no" MAXIMIZEBUTTON="no" MINIMIZEBUTTON="no" SHOWINTASKBAR="no" SINGLEINSTANCE="yes" SYSMENU="no" WINDOWSTATE="normal" SCROLL="no" INNERBORDER="no"/>
+<style>
+*{margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+body{font-family:'Microsoft YaHei','PingFang SC','Segoe UI',sans-serif;background:#FFF7EB;border-radius:14px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.55),3px 4px 18px rgba(160,110,50,0.20);}
+body::before{content:"";position:absolute;top:14px;left:7px;width:12px;height:12px;background:#FFF7EB;transform:rotate(45deg);border-radius:3px 0 0 0}
+#dragBar{position:absolute;top:0;left:0;right:0;height:36px;cursor:grab;z-index:5}
+.dot{position:absolute;top:9px;left:20px;width:16px;height:16px;background:linear-gradient(135deg,#81C784,#43A047);border-radius:50%;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,0.12);pointer-events:none;z-index:6}
+.grip{position:absolute;top:11px;right:10px;font-size:14px;color:#C9A87C;letter-spacing:3px;opacity:0.3;pointer-events:none;z-index:6}
+.sep{position:absolute;top:35px;left:12px;right:12px;height:1px;background:linear-gradient(90deg,transparent,#E8D5B8,transparent);opacity:0.4}
+#content{position:absolute;top:38px;left:0;right:0;bottom:2px;padding:6px 12px 8px;outline:none;word-wrap:break-word;overflow:hidden;line-height:1.5;color:#4E342E;font-size:15px;white-space:pre-wrap}
+#content:empty:before{content:attr(data-placeholder);color:#D4B896}
+</style>
+</head>
+<body>
+<div id="dragBar"><div class="dot"></div><div class="grip">&#x2022; &#x2022;</div></div>
+<div class="sep"></div>
+<div id="content" data-placeholder="写点什么..."></div>
+
+<script>
+/* ── 全局 ── */
+var _dr = false, _ox, _oy;
+try{var fso=new ActiveXObject('Scripting.FileSystemObject');var _f=fso.BuildPath(fso.GetParentFolderName(fso.GetFile(window.location.pathname)),'便签数据.json')}catch(e){var _f='便签数据.json'}
+var _c=document.getElementById('content');
+
+function _load(){try{var fso=new ActiveXObject('Scripting.FileSystemObject');if(fso.FileExists(_f)){var f=fso.OpenTextFile(_f,1);var d=JSON.parse(f.ReadAll());f.Close();if(d.x!=null)window.moveTo(parseInt(d.x),parseInt(d.y));if(d.text!=null)_c.innerText=d.text}}catch(e){}}
+function _save(){try{var fso=new ActiveXObject('Scripting.FileSystemObject');var f=fso.CreateTextFile(_f,true);f.Write(JSON.stringify({text:_c.innerText||'',x:window.screenLeft,y:window.screenTop}));f.Close()}catch(e){}}
+function _adj(){var mw=_c.clientWidth-14,mh=_c.clientHeight-8;if(mw<10||mh<10)return;var t=_c.innerText||'';if(t===''){_c.style.fontSize='24px';return}var lo=8,hi=24;while(lo<hi){var mid=Math.ceil((lo+hi)/2);_c.style.fontSize=mid+'px';var mr=mid<12?2:(mid<18?4:6);if(_c.scrollWidth<=mw+mr&&_c.scrollHeight<=mh+mr)lo=mid;else hi=mid-1}_c.style.fontSize=lo+'px'}
+
+/* ── 拖拽（document 级 attachEvent） ── */
+document.attachEvent('onmousedown', function() {
+  var ev = window.event;
+  if (ev.button && ev.button !== 0) return;
+  _dr = true;
+  _ox = ev.clientX - window.screenLeft;
+  _oy = ev.clientY - window.screenTop;
+});
+
+document.attachEvent('onmousemove', function() {
+  if (!_dr) return;
+  var ev = window.event;
+  window.moveTo(ev.clientX - _ox, ev.clientY - _oy);
+});
+
+document.attachEvent('onmouseup', function() {
+  if (_dr) {
+    _dr = false;
+    _save();
+  }
+});
+
+/* ── 内容编辑：双击进入编辑模式 ── */
+_c.attachEvent('ondblclick', function() {
+  _c.contentEditable = true;
+  _c.focus();
+});
+
+_c.attachEvent('onblur', function() {
+  _c.contentEditable = false;
+  _adj();
+  _save();
+});
+
+_c.attachEvent('onkeydown', function() {
+  if (window.event.keyCode == 27) { // ESC
+    _c.blur();
+    _c.contentEditable = false;
+  }
+});
+
+/* ── 初始化 ── */
+_load();_adj();setTimeout(_save,500)
+window.attachEvent('onresize',function(){setTimeout(_adj,50)})
+</script>
+<script language="VBScript">
+Sub Window_OnLoad()
+    window.resizeTo 180, 115
+End Sub
+</script>
+</body>
+</html>
